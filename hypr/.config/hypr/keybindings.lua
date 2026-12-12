@@ -7,7 +7,7 @@ hl.bind(main_mod .. " + Return", hl.dsp.exec_cmd(terminal), { release = true })
 hl.bind(main_mod .. " + Q", hl.dsp.window.close())
 hl.bind(
 	main_mod .. " + M",
-	hl.dsp.exec_cmd("command -v hyprshurdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
+	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
 )
 hl.bind(main_mod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(main_mod .. " + B", hl.dsp.window.float({ action = "toggle" }))
